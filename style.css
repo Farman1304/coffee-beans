@@ -1,0 +1,57 @@
+.nav-color {
+    background-color: rgb(90, 54, 54);
+};
+
+.nav-color {
+  background-color: rgb(90, 54, 54);
+
+}
+
+/* Make all navbar links white */
+.nav-color .nav-link {
+  color: white !important;
+  font-weight: bolder;
+}
+
+/* Active link */
+.nav-color .nav-link.active {
+  color: white !important;
+}
+
+
+.img-col {
+    /* background-color: rgb(90, 54, 54); */
+  height: 100%;
+}
+
+.img-col img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;  
+}
+
+.bg-color {
+    background-color: #E2D9C8;
+    width: 98rem;
+}
+h4 {
+    font-size: small;
+    margin-top: 1rem;
+}
+
+.Order {
+    background-color: rgb(90, 54, 54);
+    color: white;
+    font-size: small;
+}
+.checkList {
+
+    background-color: #E2D9C8;
+
+}
+
+.explore {
+    background-color: rgb(90, 54, 54);
+    color: white;
+    font-size: small;
+}
